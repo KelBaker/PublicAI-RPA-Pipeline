@@ -1,2 +1,10 @@
 .env
 /venv
+__pycache__/
+*.pyc
+
+# Banco SQLite local (gerado em tempo de execução)
+data/
+*.db
+
+.pytest_cache/
